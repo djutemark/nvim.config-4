@@ -49,6 +49,8 @@ Plug('lewis6991/gitsigns.nvim')
 Plug('folke/trouble.nvim')
 Plug('numToStr/Comment.nvim')
 
+Plug('OXY2DEV/markview.nvim')
+
 -- -- Shorthand notation for GitHub; translates to https://github.com/junegunn/seoul256.vim.git
 -- Plug('junegunn/seoul256.vim')
 --
