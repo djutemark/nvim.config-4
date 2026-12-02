@@ -1,7 +1,7 @@
 require("mason").setup()
 require("mason-lspconfig").setup({
   ensure_installed = {
-    'lua_ls', 'omnisharp', 'svelte', 'ts_ls', 'gopls', 'templ', 'html', 'clangd' },
+    'lua_ls', 'svelte', 'ts_ls', 'gopls', 'templ', 'html', 'clangd' },
   automatic_installation = true,
 })
 
@@ -51,18 +51,13 @@ local servers = {
   'rust_analyzer',
   'graphql',
   'cssls',
+  'roslyn_ls',
 }
 for _, lsp in ipairs(servers) do
   vim.lsp.enable(lsp, {
     capabilities = capabilities,
   })
 end
-
--- OmniSharp needs explicit cmd because Mason installs it as "OmniSharp" (PascalCase)
-vim.lsp.enable('omnisharp', {
-  capabilities = capabilities,
-  cmd = { "OmniSharp" },
-})
 
 vim.lsp.enable('html', {
   capabilities = capabilities,
